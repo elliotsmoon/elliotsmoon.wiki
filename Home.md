@@ -1,0 +1,1 @@
+Hey! The help here is the same help that comes up when you click/type a help topic in the wizard. Feel free to look around for more about this app!
